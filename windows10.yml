@@ -4,11 +4,9 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "10"
-      USERNAME: "MASTER"
-      PASSWORD: "admin@123"
-      RAM_SIZE: "8G"
-      CPU_CORES: "4"
+      VERSION: "${VERSION:-10}"
+      USERNAME: "${USERNAME:-MASTER}"
+      PASSWORD: "${PASSWORD   CPU_CORES: "4"
       DISK_SIZE: "600G"
       DISK2_SIZE: "200G"
     devices:
